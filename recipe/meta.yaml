@@ -1,5 +1,5 @@
 {% set name = "furones" %}
-{% set version = "0.4.0" %}
+{% set version = "0.4.1" %}
 {% set python_min = "3.12" %}
 
 package:
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/furones-{{ version }}.tar.gz
-  sha256: e5e5b68d2b03dfecabbf2fe7895b8312ec38558083733b56e2385ceaa0b0ad50
+  sha256: 5a89c6942ee6c4c34baf46ce25461e197a0831bfc12c0783806991063e5d3475
 
 build:
   entry_points:
